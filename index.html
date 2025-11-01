@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>de9awi — Premium Shop</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/qrcode.js@1.0.0/lib/qrcode.min.js"></script>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav">
+    <h1 class="logo">de9awi</h1>
+    <div class="nav-links">
+      <a href="#" class="nav-btn active">SHOPS</a>
+      <a href="admin.html" class="nav-btn">ADMIN</a>
+    </div>
+    <div class="auth">
+      <button onclick="openModal('signup')" class="auth-btn">Sign Up</button>
+      <button onclick="openModal('signin')" class="auth-btn">Sign In</button>
+    </div>
+    <div class="lang">
+      <span onclick="setLang('en')" class="flag active">EN</span>
+      <span onclick="setLang('fr')" class="flag">FR</span>
+      <span onclick="setLang('ar')" class="flag">AR</span>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <h1>Welcome to de9awi</h1>
+    <p>Your vault of premium digital goods.</p>
+  </section>
+
+  <!-- PRODUCTS -->
+  <section class="products">
+    <div class="product" data-name="Redotpay Account" data-price="$50">
+      <img src="https://i.imgur.com/8q2n1kP.png" alt="Redotpay" />
+      <h3>Redotpay Account</h3>
+      <p>Full access with balance</p>
+      <div class="price">$50 USD</div>
+      <button class="buy-btn" onclick="goToPayment(this)">BUY NOW</button>
+    </div>
+
+    <div class="product" data-name="Visa/Mastercard" data-price="€60">
+      <img src="https://i.imgur.com/3x9m7vL.png" alt="Card" />
+      <h3>Card Visa/Mastercard</h3>
+      <p>500€ / 700€ balance</p>
+      <div class="price">€60</div>
+      <button class="buy-btn" onclick="goToPayment(this)">BUY NOW</button>
+    </div>
+
+    <div class="product" data-name="Mystery Key" data-price="$25">
+      <img src="https://i.imgur.com/9k4p2mX.png" alt="Key" />
+      <h3>Mystery Vault Key</h3>
+      <p>Random premium item</p>
+      <div class="price">$25 USD</div>
+      <button class="buy-btn" onclick="goToPayment(this)">BUY NOW</button>
+    </div>
+  </section>
+
+  <!-- MODAL -->
+  <div id="modal" class="modal">
+    <div class="modal-content">
+      <span class="close" onclick="closeModal()">×</span>
+      <div id="modal-body"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
